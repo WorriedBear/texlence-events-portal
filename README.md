@@ -2,7 +2,7 @@
 
 A single, searchable home for every event happening at XLRI Jamshedpur — built by the Product Vertical, Prometheus (Technology Committee, XLRI Jamshedpur).
 
-**Live:** [texlence-events-portal.vercel.app](https://texlence-events-portal.vercel.app)
+**Live:** [texlence-events-portal.vercel.app](https://texlence-events-portal.vercel.app) — auto-deployed from `master` on every push.
 
 ## Project Overview
 
