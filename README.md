@@ -2,6 +2,8 @@
 
 A single, searchable home for every event happening at XLRI Jamshedpur — built by the Product Vertical, Prometheus (Technology Committee, XLRI Jamshedpur).
 
+**Live:** [texlence-events-portal.vercel.app](https://texlence-events-portal.vercel.app)
+
 ## Project Overview
 
 TeXLence Events Portal is a lightweight, student-facing web app that centralizes campus event discovery and personal event tracking. Instead of hunting through WhatsApp groups, Instagram stories, and forwarded emails, students can browse, search, filter, and register for events in one place — and see everything they've committed to in a personal "My Events" dashboard.
